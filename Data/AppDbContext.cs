@@ -13,6 +13,14 @@ namespace MotherloadeDB.Data
 
         public DbSet<Company> Companies { get; set; }
 
+        public AppDbContext()
+        {
+        }
+
+        public AppDbContext(DbContextOptions<AppDbContext> options)
+            : base(options)
+        {
+        }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
